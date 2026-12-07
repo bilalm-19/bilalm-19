@@ -9,7 +9,7 @@
 
 ### 🛠️ Personal Projects
 * 🏅 **[Weblympics](https://github.com/bilalm-19/weblympics)**: Webcam-controlled sports game in the browser, inspired by Wii Sports: six sports played with your body against bots or friends. Built with Claude Code.
-* 🔍 **[Pocket-Lens](https://github.com/bilalm-19/pocket-lens)**: Local coding assistant for an 8 GB GPU. A 4-bit Qwen3.5-4B base model carries per-domain LoRA adapters (data science, SQL, shell), and a lightweight router picks the adapter for each prompt.
+* 🔍 **[Pocket-Lens](https://github.com/bilalm-19/pocket-lens)**: Local coding assistant for an 8 GB GPU. A 4-bit Qwen3.5-4B base model carries per-domain LoRA adapters (data science, SQL, shell), and a lightweight router picks the adapter for each prompt. Built with Claude Code.
 * 🎨 **[Colourise-Net](https://github.com/bilalm-19/colourise-net)**: PyTorch U-Net that colourises greyscale images, served through a FastAPI inference server with a web demo.
 * 🧱 **[Life2Craft](https://github.com/bilalm-19/life2craft)**: Turns a photo of an object into a Minecraft build you can paste in with WorldEdit or Litematica.
 * 🔋 **[Battery Buddy](https://github.com/bilalm-19/battery_buddy)**: Grid-scale battery trading simulator with an AI-powered decision maker.
